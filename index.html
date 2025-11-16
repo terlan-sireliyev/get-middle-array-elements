@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>как получить только середину массива</title>
+  </head>
+  <body>
+    <h1>как получить только середину массива</h1>
+  </body>
+  <script>
+    const numbers = [1, 2, 3, 4, 5, 6];
+    function getMiddleNumbers(num) {
+      const middleNumbers = num.slice(1, num.length - 1);
+      return middleNumbers;
+    }
+    console.log(getMiddleNumbers(numbers));
+  </script>
+</html>
